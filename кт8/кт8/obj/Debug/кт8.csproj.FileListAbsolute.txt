@@ -1,0 +1,7 @@
+C:\Users\FominaYI\source\repos\кт8\кт8\bin\Debug\кт8.exe.config
+C:\Users\FominaYI\source\repos\кт8\кт8\bin\Debug\кт8.exe
+C:\Users\FominaYI\source\repos\кт8\кт8\bin\Debug\кт8.pdb
+C:\Users\FominaYI\source\repos\кт8\кт8\obj\Debug\кт8.csproj.AssemblyReference.cache
+C:\Users\FominaYI\source\repos\кт8\кт8\obj\Debug\кт8.csproj.CoreCompileInputs.cache
+C:\Users\FominaYI\source\repos\кт8\кт8\obj\Debug\кт8.exe
+C:\Users\FominaYI\source\repos\кт8\кт8\obj\Debug\кт8.pdb
